@@ -7,3 +7,10 @@ Some new features planned for my Marlin fork:
 - SD Card Sorting: List files alphabetically using extra RAM. (not printing, are ya?)
   (We "cheat" by pre-reading the dir and producing a sort-key, 1 byte per file.)
 - Make M0 & M1 work like M117, as in: "M0 Insert Filament Now"
+
+Previous Contributions:
+
+- SD Card Depth: Added more levels of SD Card navigation for better organizing files.
+- Custom Mendel Name: Change the name of the printer in the "Ready" message.
+- Set Home Offsets: This sets Home Offsets based on the current position. (Used after homing and moving axes, usually the Z axis as a lazy way to avoid moving the Z endstop.)
+- LCD Z Pos: Needed to round up Z to the nearest 0.0001 to hide float precision issues.
