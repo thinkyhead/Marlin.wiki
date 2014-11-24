@@ -1,6 +1,4 @@
-Welcome to the Marlin wiki!
-
-Some new features planned for my Marlin fork:
+**Planned Features**
 
 - Safe Home: Raise the nozzle a few mm before homing. (Rare that Z is at its apex.)
 - LCD Marquee: For LCDs with only one message line, scroll/page longer messages.
@@ -8,7 +6,7 @@ Some new features planned for my Marlin fork:
   (We "cheat" by pre-reading the dir and producing a sort-key, 1 byte per file.)
 - Make M0 & M1 work like M117, as in: "M0 Insert Filament Now"
 
-Previous Contributions:
+**Previous Features**
 
 - SD Card Depth: Added more levels of SD Card navigation for better organizing files.
 - Custom Mendel Name: Change the name of the printer in the "Ready" message.
