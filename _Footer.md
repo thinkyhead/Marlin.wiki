@@ -1,1 +1,1 @@
-_©2014 Thinkyhead_
+_Portions ©2014 Thinkyhead_
