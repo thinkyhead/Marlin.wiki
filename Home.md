@@ -1,10 +1,10 @@
 **Planned Features**
 
-1 SD Card Sorting: List files alphabetically using extra RAM. (not printing, are ya?)
+1. SD Card Sorting: List files alphabetically using extra RAM. (not printing, are ya?)
   (We "cheat" by pre-reading the dir and producing a sort-key, 1 byte per file.)
-1 Safe Home: Raise the nozzle a few mm before homing. (Rare that Z is at its apex.)
-1 LCD Marquee: For LCDs with only one message line, scroll/page longer messages.
-1 Make M0 & M1 work like M117, as in: "M0 Insert Filament Now"
+1. Safe Home: Raise the nozzle a few mm before homing. (Rare that Z is at its apex.)
+1. LCD Marquee: For LCDs with only one message line, scroll/page longer messages.
+1. Make M0 & M1 work like M117, as in: "M0 Insert Filament Now"
 
 **Previous Features**
 
