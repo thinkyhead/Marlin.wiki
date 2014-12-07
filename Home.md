@@ -5,7 +5,7 @@
 1. Safe Home: Raise the nozzle a few mm before homing. (Rare that Z is at its apex.)
 1. LCD Marquee: For LCDs with only one message line, scroll/page longer messages.
 1. Display Z without padding or trailing "0" characters.
-1. Implement a progress bar for 20x4 LCD which replaces the "Printing..." message.
+1. LCD Progress Bar: For 20x4 LCD replace the "Printing..." message with a bar.
 
 **Previous Features**
 
