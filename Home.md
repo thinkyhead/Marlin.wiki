@@ -1,7 +1,7 @@
 **Planned Features**
 
 1. SD Card Sorting: List files alphabetically using extra RAM. (not printing, are ya?)
-  (We "cheat" by pre-reading the dir and producing a sort-key, 1 byte per file.)
+  (We "cheat" by pre-reading the dir and producing a sort-key, 1 byte per file/folder.)
 1. Safe Home: Raise the nozzle a few mm before homing. (Rare that Z is at its apex.)
 1. LCD Marquee: For LCDs with only one message line, scroll/page longer messages.
 1. Display Z without padding or trailing "0" characters.
