@@ -4,12 +4,13 @@
   (We "cheat" by pre-reading the dir and producing a sort-key, 1 byte per file.)
 1. Safe Home: Raise the nozzle a few mm before homing. (Rare that Z is at its apex.)
 1. LCD Marquee: For LCDs with only one message line, scroll/page longer messages.
-1. Make M0 & M1 work like M117, as in: "M0 Insert Filament Now"
 1. Display Z without padding or trailing "0" characters.
 1. Implement a progress bar for 20x4 LCD which replaces the "Printing..." message.
 
 **Previous Features**
 
+- Make M0 & M1 work like M117, as in: "M0 Insert Filament Now"
+- Prevent "Wait for user" click from activating the menu
 - SD Card Depth: Added more levels of SD Card navigation for better organizing files.
 - Custom Mendel Name: Change the name of the printer in the "Ready" message.
 - Set Home Offsets: This sets Home Offsets based on the current position. (Used after homing and moving axes, usually the Z axis as a lazy way to avoid moving the Z endstop.)
