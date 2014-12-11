@@ -1,4 +1,5 @@
 **Thinkyhead Marlin**
+
 Welcome to the Thinkyhead Marlin fork. Here you'll find any features currently in-progress, plus my cutting-edge branch, which contains all my modifications in a single place.
 
 Most of my emphasis has so far been on improving the Marlin user experience as it applies to my one-and-only printer, a RepRap with an Arduino Mega2560 and a G3D LCD panel with SD card slot. Since I do all my printing from SD, I decided to first add features to enhance and speed up SD card navigation. Even modest boards should be able to use sorting, while boards with a bit more SRAM can buffer file listings for much faster (and glitch-free) file navigation.
