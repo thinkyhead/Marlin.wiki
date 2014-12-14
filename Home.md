@@ -5,6 +5,7 @@ Welcome to the Thinkyhead Marlin fork. Here you'll find any features currently i
 Most of my emphasis has so far been on improving the Marlin user experience as it applies to my one-and-only printer, a RepRap with an Arduino Mega2560 and a G3D LCD panel with SD card slot. Since I do all my printing from SD, I decided to first add features to enhance and speed up SD card navigation. Even modest boards should be able to use sorting, while boards with a bit more SRAM can buffer file listings for much faster (and glitch-free) file navigation.
 
 **Progress Bar**
+
 I just added a progress bar for small LCD screens and it's pretty nice. I like being able to see print progress from across the room. Since the Hitachi HD44780 LCD controller can only use 8 custom characters, and they're already used up by Marlin, hooks were added to change custom characters when changing menus. Other sub-menus can benefit from this new trick!
 
 There was the question of what to do about the LCD Status Message, which is pretty important. The status message is shown immediately and remains visible for 2 seconds. Then it alternates with the progress bar every 2 seconds. This timing can be adjusted.
