@@ -4,7 +4,12 @@ Welcome to the Thinkyhead Marlin fork. Here you'll find any features currently i
 
 Most of my emphasis has so far been on improving the Marlin user experience as it applies to my one-and-only printer, a RepRap with an Arduino Mega2560 and a G3D LCD panel with SD card slot. Since I do all my printing from SD, I decided to first add features to enhance and speed up SD card navigation. Even modest boards should be able to use sorting, while boards with a bit more SRAM can buffer file listings for much faster (and glitch-free) file navigation.
 
-Another feature that seems desirable is a progress bar for small LCD screens like mine. It's nice to be able to see print progress from across the room. So I started to make a progress bar, and of course it didn't work. I didn't realize that my LCD controller can only create 8 custom characters, and they're all used up by Marlin already. Rather than throw it in, I came up with a compromise. You can have a progress bar, or you can have three special characters that you'll hardly miss. I prefer the progress bar.
+**Progress Bar**
+I just added a progress bar for small LCD screens and it's pretty nice. I like being able to see print progress from across the room. When I first wrote the code, of course it didn't work. I didn't realize that the Hitachi HD44780 LCD controller can only use 8 custom characters, and they're already used up by Marlin. Rather than throw it in, I found a compromise. You can have a progress bar, or you can have three special characters that you'll hardly miss. I prefer the progress bar.
+
+There was the question of what to do about the LCD Status Message. That's pretty important! The status message is shown immediately and remains visible for 2 seconds. Then it alternates with the progress bar every 2 seconds. This timing can be adjusted.
+
+The downside to keeping the lcd status message alive (indefinitely) is that some messages get stale, and others don't need repetition. Some slicers print messages like "Heating Done" as part of their Start GCode, which then hang around, blinking, forever. If you want to see the progress bar and nothing else, just add "M117" to the end of your Start GCode in your slicer. This clears the status message so only the progress bar will be visible.
 
 **Pending Features - Not yet in the main Marlin branch**
 
