@@ -16,14 +16,14 @@ The downside to keeping the lcd status message alive (indefinitely) is that some
 
 1. SD Card Sorting: List files alphabetically using extra RAM. (not printing, are ya?)
   (We "cheat" by pre-reading the dir and producing a sort-key, 1 byte per file/folder.)
-1. Readable Z: Show Z more like X and Y, with minimal digits.
-1. LCD Progress Bar: Show a graphical progress bar on small LCD screens when SD printing.
-1. LCD Long Filenames: Show the long filename when starting a print.
 1. Safe Home: Raise the nozzle a few mm before homing. (Rare that Z is at its apex.)
 1. LCD Marquee: For LCDs with only one message line, scroll/page longer messages.
 
 **Previous Features**
 
+- LCD Long Filenames: Show the long filename when starting a print.
+- LCD Progress Bar: Show a graphical progress bar on small LCD screens when SD printing.
+- Readable Z: Show Z more like X and Y, with minimal digits.
 - Make M0 & M1 work like M117, as in: "M0 Insert Filament Now"
 - Prevent "Wait for user" click from activating the menu
 - SD Card Depth: Added more levels of SD Card navigation for better organizing files.
